@@ -22,6 +22,8 @@ A marketing and recruiting team works with prospects from four industries: Beaut
 
 ## Key Insights
 
+![Marketing campaign dashboard in Power BI](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/blob/Dashboard/screendashboardrhh.jpg?raw=true)
+
 | Total Prospects | Open Rate | Click Rate | Reply Rate |
 |:---:|:---:|:---:|:---:|
 | 163 | 68% | 40% | 4% |
