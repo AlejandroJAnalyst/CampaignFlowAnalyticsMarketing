@@ -4,34 +4,28 @@
 
 **Skills shown:** Python, pandas, ETL, data modeling, Power BI, marketing analytics.
 
-## Key Metrics
-| Contacts | Industries | Open Rate | Click Rate | Reply Rate |
-|:---:|:---:|:---:|:---:|:---:|
-| 203 | 4 | 58% | 38% | 14% |
-
-Engagement rates cover 74 sends across the newsletter and three New Clients campaigns.
-
-## Campaign Performance
-| Campaign | Sends | Open Rate | Click Rate | Reply Rate |
-|:---|---:|---:|---:|---:|
-| Q3 Newsletter | 40 | 50% | 25% | 13% |
-| New Clients Fashion | 10 | 60% | 50% | 20% |
-| New Clients Beauty | 12 | 75% | 58% | 8% |
-| New Clients Wellness | 12 | 67% | 50% | 17% |
+> **Note:** This project is organized in branches: [Data](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/tree/Data) for the datasets, [ETL](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/tree/ETL) for the Python notebook and [Dashboard](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/tree/Dashboard) for the Power BI file.
 
 ## Key Insights
-1. **Targeted campaigns outperform the newsletter** in open and click rates.
-2. **Beauty drives the most attention**, with a 75% open rate and a 58% click rate.
-3. **Fashion drives the most conversation**, with a 20% reply rate.
-4. **The pipeline has room to grow:** 24% of contacts are clients and 32% are being approached.
-5. **Beauty is the most mature segment**, with 36% of its original prospect list already clients.
-6. **Data validation is a clear opportunity:** 22% of contacts are flagged as Bad Data.
+
+![Marketing campaign dashboard in Power BI](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/blob/Dashboard/screendashboardrhh.jpg?raw=true)
+
+| Total Prospects | Open Rate | Click Rate | Reply Rate |
+|:---:|:---:|:---:|:---:|
+| 163 | 68% | 40% | 4% |
+
+1. **The pipeline is full of opportunity:** 36% of prospects are being approached and 27% are already clients.
+2. **Beauty and Fashion lead the database** with 49 and 47 prospects, followed by MLM (36) and Wellness (35).
+3. **IP Beauty June 2025 is the most engaging campaign**, with 59 combined opens, clicks and replies.
+4. **New Clients Beauty ranks second** with 44 interactions.
+5. **Interest is high but replies are low:** a 68% open rate against a 4% reply rate.
+6. **Data validation adds value:** 13% of prospects are flagged as Bad Data.
 
 ## Recommendations
-1. Prioritize targeted New Clients campaigns over general sends.
-2. Move contacts who click or reply into Impact Player campaigns.
-3. Validate contact data before each send.
-4. Follow up with the contacts in the Approaching stage.
+1. Follow up with the prospects in the Approaching stage.
+2. Reuse the IP Beauty approach in other industries.
+3. Add a clear call to action to turn opens into replies.
+4. Validate contact data before each send.
 
 ## Campaign Types
 | Type | Objective |
