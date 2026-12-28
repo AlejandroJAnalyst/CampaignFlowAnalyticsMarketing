@@ -1,110 +1,64 @@
-> **Note**: By default, you are viewing the `main` branch. To explore different project components, please select from the available branches above:
-> - **data**: Contains raw and processed datasets `Data`
-> - **etl**: `ETL` pipeline and data processing scripts
-> - **dashboard**: Power BI files and visualization components `Dashborad`
+# Marketing Campaign Analytics
 
-# Marketing Data Correlation & Campaign Analytics Dashboard
+> **In short:** I unified prospect and campaign data from four industries into one model and a Power BI dashboard that shows who to contact next and which campaigns engage best.
 
-## Project Overview
+**Skills shown:** Python, pandas, ETL, data modeling, Power BI, marketing analytics.
 
-* Marketing analytics project focused on correlating prospect data with campaign performance.
-* Simulates a real-world scenario involving multi-campaign engagement tracking and decision support.
-* Goal: unify disparate data sources into a single analytical model to drive marketing actions.
-* Built and published as part of a professional **Data Analyst / BI portfolio**.
+## Key Metrics
+| Contacts | Industries | Open Rate | Click Rate | Reply Rate |
+|:---:|:---:|:---:|:---:|:---:|
+| 203 | 4 | 58% | 38% | 14% |
 
-## Business Context
+Engagement rates cover 74 sends across the newsletter and three New Clients campaigns.
 
-* Campaign types and objectives:
+## Campaign Performance
+| Campaign | Sends | Open Rate | Click Rate | Reply Rate |
+|:---|---:|---:|---:|---:|
+| Q3 Newsletter | 40 | 50% | 25% | 13% |
+| New Clients Fashion | 10 | 60% | 50% | 20% |
+| New Clients Beauty | 12 | 75% | 58% | 8% |
+| New Clients Wellness | 12 | 67% | 50% | 17% |
 
-  * **New Clients**: generate new opportunities.
-  * **Impact Player**: deepen engagement with high-potential prospects.
-  * **Newsletter**: maintain industry awareness (prospects and candidates).
-* Prospects can transition between campaign types based on engagement behavior (opens, clicks).
-* Accurate data correlation is required to track the prospect lifecycle and campaign effectiveness.
+## Key Insights
+1. **Targeted campaigns outperform the newsletter** in open and click rates.
+2. **Beauty drives the most attention**, with a 75% open rate and a 58% click rate.
+3. **Fashion drives the most conversation**, with a 20% reply rate.
+4. **The pipeline has room to grow:** 24% of contacts are clients and 32% are being approached.
+5. **Beauty is the most mature segment**, with 36% of its original prospect list already clients.
+6. **Data validation is a clear opportunity:** 22% of contacts are flagged as Bad Data.
 
-## Project Scope
+## Recommendations
+1. Prioritize targeted New Clients campaigns over general sends.
+2. Move contacts who click or reply into Impact Player campaigns.
+3. Validate contact data before each send.
+4. Follow up with the contacts in the Approaching stage.
 
-* End-to-end analytics workflow, from raw data to dashboard insights.
-* Focus on data correlation, segmentation, and performance evaluation.
-* Deliverables included in this repository:
+## Campaign Types
+| Type | Objective |
+|:---|:---|
+| New Clients | Generate new opportunities |
+| Impact Player | Deepen engagement with high potential prospects |
+| Newsletter | Keep prospects and candidates informed |
 
-  * Raw (fictitious) datasets
-  * Python-based ETL pipeline
-  * Final analytical dataset
-  * Interactive dashboard
+## Process
+1. **Ingest** prospect lists and campaign exports from Excel.
+2. **Clean** by standardizing names and fields and removing duplicate emails.
+3. **Unify** all prospects into a master table with industry and Global Stage.
+4. **Visualize** the results in Power BI.
 
-> All data used in this project is fictional and intended solely for demonstration purposes.
+## Dashboard
+The Power BI report includes total prospects, distribution by industry and stage, open, click and reply rates, results by campaign, a prospect table and filters by name, company, email, industry and campaign.
 
-## Data Sources
+## Repository
+| Branch | Content |
+|:---|:---|
+| [main](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/tree/main) | ETL notebook and this README |
+| [Data](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/tree/Data) | Source and final datasets |
+| [ETL](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/tree/ETL) | Python ETL notebook |
+| [Dashboard](https://github.com/AlejandroJAnalyst/CampaignFlowAnalyticsMarketing/tree/Dashboard) | Power BI file |
 
-* Prospect master data (unique identifiers, industry, attributes).
-* Campaign participation records.
-* Campaign performance metrics:
-
-  * Opens
-  * Clicks
-  * Responses
-
-## Data Processing & ETL
-
-* Implemented in **Python** using analytical libraries.
-* Key ETL steps:
-
-  * Data ingestion from raw files.
-  * Data quality checks (duplicates, missing IDs, inconsistent naming).
-  * Field standardization (emails, campaign names, stages).
-  * Correlation of prospects across campaigns using unique identifiers.
-  * Creation of derived fields:
-
-    * Engagement indicators
-    * Global Stage per prospect
-* Output: clean, structured dataset optimized for BI consumption.
-
-## Dashboard Overview
-
-* Single, unified dashboard designed for interactive exploration.
-* Eliminates the need to navigate multiple spreadsheets.
-* Enables dynamic segmentation and drill-down analysis.
-
-### Key Metrics & Views
-
-* Total prospects and distribution by industry.
-* Global Stage of each prospect.
-* Campaign status per prospect.
-* Campaign performance metrics:
-
-  * Open rates
-  * Click rates
-  * Responses
-* Supports decisions such as promoting prospects from **New Clients** to **Impact Player** campaigns.
-
-## Tools & Technologies
-
-* **Python** (ETL and data preparation)
-* **Pandas / NumPy** (data manipulation)
-* **BI Tool** (dashboard creation)
-* **GitHub** (version control and portfolio presentation)
-
-## Repository Structure
-
-```
-├── data/
-│   ├── raw/               # Original fictitious datasets
-│   └── processed/         # Final dataset after ETL
-├── etl/
-│   └── data_pipeline.ipynb   # Python ETL script
-├── dashboard/
-│   └── dashboard_file     # BI dashboard file or link
-├── README.md
-```
-
-## Key Takeaways
-
-* Demonstrates end-to-end marketing analytics and BI skills.
-* Emphasis on data correlation, not just visualization.
-* Reflects real-world challenges in campaign analytics and prospect lifecycle management.
+## Tools
+Python, pandas, NumPy, thefuzz, Power BI, GitHub.
 
 ## Disclaimer
-
-* All data in this repository is fictional.
-* This project is for portfolio and technical demonstration purposes only.
+All data in this repository is fictional and intended for demonstration purposes only.
